@@ -17,7 +17,7 @@ const tushar = {
   role: "Aspiring Full Stack Developer",
   stack: ["React", "Node.js", "Express", "MongoDB"],
   learning: ["TypeScript", "DSA in Java"],
-  building: "AI Job Prep Pro",
+  building: ["AI Job Prep Pro", "Exam Notes Generator"],
   openTo: ["Full Stack projects", "AI projects", "Internships"],
 };
 ```
@@ -40,9 +40,9 @@ const tushar = {
 <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>Gemini AI</code></p>
 </td>
 <td width="50%" valign="top">
-<h3>🤖 SwarmMind AI</h3>
-<p>Hackathon project: autonomous multi-agent system for real-time warehouse robot coordination and route optimization. Contributed to the frontend.</p>
-<p><code>Multi-Agent AI</code> <code>Hackathon</code></p>
+<h3>📝 Exam Notes Generator</h3>
+<p>A tool for creating exam-ready notes to make revision quicker and easier.</p>
+<p><code>🚧 Work in Progress</code></p>
 </td>
 </tr>
 </table>
