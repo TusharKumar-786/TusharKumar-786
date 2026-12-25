@@ -63,11 +63,11 @@ const tushar = {
 
 ## 🔥 Contribution Streak
 
-<p align="center"><img src="https://streak-stats.demolab.com/?user=TusharKumar-786&theme=tokyonight&hide_border=true" alt="Contribution streak" /></p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=TusharKumar-786&theme=tokyonight&hide_border=true&v=2" alt="Contribution streak" /></p>
 
 ## 📈 Commit Activity Graph
 
-<p align="center"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=TusharKumar-786&bg_color=1a1b27&color=58a6ff&line=8b5cf6&point=ffffff&area=true&area_color=6a11cb&hide_border=true&radius=10&custom_title=Tushar%27s%20Contribution%20Journey" width="100%" alt="Contribution activity graph" /></p>
+<p align="center"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=TusharKumar-786&bg_color=1a1b27&color=58a6ff&line=8b5cf6&point=ffffff&area=true&area_color=6a11cb&hide_border=true&radius=10&custom_title=Tushar%27s%20Contribution%20Journey&v=2" width="100%" alt="Contribution activity graph" /></p>
 
 ## 🤝 Let's Connect
 
