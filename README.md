@@ -1,33 +1,124 @@
-<h1 align="center">Hi 👋, I'm Tushar Kumar</h1>
-<h3 align="center">spiring Full Stack Developer | React, Node.js & Gen AI</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tusharkumar-786&label=Profile%20views&color=0e75b6&style=flat" alt="tusharkumar-786" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tusharkumar-786" alt="tusharkumar-786" /></a> </p>
+\<h1 align="center">Hi 👋, I'm Tushar Kumar\</h1> \<h3 align="center">Full Stack Developer | MERN Stack | Generative AI\</h3>
 
-- 🔭 I’m currently working on [Ai Job Prep Pro](https://github.com/TusharKumar-786/ai-job-prep-pro)
+\<p align="center">   Building scalable web applications and AI-powered solutions.   \<br/>   Passionate about backend engineering, problem-solving and exploring Generative AI. \</p>
 
-- 🌱 I’m currently learning **TypeScript, Full Stack Development, DSA in Java**
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=tusharkumar-786&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=tusharkumar-786\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views"/>
+\</p>
 
-- 👯 I’m looking to collaborate on **Full Stack and AI projects**
+---
 
-- 👨‍💻 All of my projects are available at [https://github.com/TusharKumar-786?tab=repositories](https://github.com/TusharKumar-786?tab=repositories)
+## 🚀 About Me
 
-- 💬 Ask me about **JavaScript, React, Node.js, Express**
+- 🔭 Currently working on **AI Job Prep Pro**
+- 🌱 Exploring **Generative AI, LLM APIs, TypeScript and Full Stack Development**
+- 💻 Interested in **Backend Development, System Design and AI Integration**
+- 👯 Open to collaborating on **Full Stack and AI-powered projects**
+- 🧠 Practicing **Data Structures and Algorithms in Java**
+- 💬 Ask me about **JavaScript, React, Node.js, Express and GenAI**
+- 📫 Reach me at [**tusharsingla3690@gmail.com**](mailto\:tusharsingla3690@gmail.com)
 
-- 📫 How to reach me **tusharsingla3690@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/tushar-kumar-78534a408" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="tushar-kumar-78534a408" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/tushar_3690" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="tushar_3690" height="30" width="40" /></a>
-</p>
+## 🛠️ Tech Stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://cassandra.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cassandra/apache_cassandra-icon.svg" alt="cassandra" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Languages
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tusharkumar-786&show_icons=true&locale=en&layout=compact" alt="tusharkumar-786" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,cpp,js,ts,python](https://skillicons.dev/icons?i=java,cpp,js,ts,python)" />
+\</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tusharkumar-786&show_icons=true&locale=en" alt="tusharkumar-786" /></p>
+### Frontend Development
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tusharkumar-786&" alt="tusharkumar-786" /></p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=react,html,css,tailwind](https://skillicons.dev/icons?i=react,html,css,tailwind)" /> \</p>
+
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis](https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,redis)" />
+\</p>
+
+### AI & Tools
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,postman,linux,vscode](https://skillicons.dev/icons?i=docker,git,github,postman,linux,vscode)" />
+\</p>
+
+---
+
+## 📌 Featured Projects
+
+### AI Job Prep Pro
+
+An AI-powered platform designed to help users prepare for job interviews and improve their placement readiness.
+
+\<p>
+&#x20; \<a href="[https://github.com/TusharKumar-786/ai-job-prep-pro](https://github.com/TusharKumar-786/ai-job-prep-pro)">
+&#x20;   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=tusharkumar-786&repo=ai-job-prep-pro&theme=tokyonight](https://github-readme-stats.vercel.app/api/pin/?username=tusharkumar-786\&repo=ai-job-prep-pro\&theme=tokyonight)" />
+&#x20; \</a>
+\</p>
+
+---
+
+## 📊 GitHub Analytics
+
+\<p align="center">
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api?username=tusharkumar-786&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=tusharkumar-786\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tusharkumar-786&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=tusharkumar-786\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+### ⭐ Repository Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftusharkumar-786&query=%24.public_repos&label=Public%20Repositories&color=blue&style=for-the-badge](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ftusharkumar-786\&query=%24.public_repos\&label=Public%20Repositories\&color=blue\&style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/github/stars/tusharkumar-786?style=for-the-badge&label=Total%20Stars&color=yellow](https://img.shields.io/github/stars/tusharkumar-786?style=for-the-badge\&label=Total%20Stars\&color=yellow)" />
+\</p>
+
+### 🔥 Contribution Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=tusharkumar-786&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=tusharkumar-786\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+### 📈 Contribution Activity Graph
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=tusharkumar-786&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=tusharkumar-786\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" />
+\</p>
+
+### 🗓️ Contribution Calendar
+
+\<p align="center">
+&#x20; \<img src="[https://ghchart.rshah.org/8A2BE2/tusharkumar-786](https://ghchart.rshah.org/8A2BE2/tusharkumar-786)" width="100%" alt="GitHub Contribution Calendar"/>
+\</p>
+
+---
+
+## 🏆 GitHub Achievements
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=tusharkumar-786&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=tusharkumar-786\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" width="100%" />
+\</p>
+
+---
+
+## 🤝 Connect With Me
+
+\<p align="center">
+&#x20; \<a href="[https://linkedin.com/in/tushar-kumar-78534a408](https://linkedin.com/in/tushar-kumar-78534a408)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.leetcode.com/tushar_3690](https://www.leetcode.com/tushar_3690)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:tusharsingla3690\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)"/>
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<b>Building. Learning. Improving. One commit at a time.\</b>
+\</p>
+
