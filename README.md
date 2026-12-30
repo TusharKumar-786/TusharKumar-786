@@ -50,27 +50,18 @@ const tushar = {
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FTusharKumar-786&query=%24.public_repos&label=Public%20Repos&color=0e75b6&style=for-the-badge&logo=github" alt="Public repos" />
-  <img src="https://img.shields.io/github/stars/TusharKumar-786?style=for-the-badge&label=Total%20Stars&color=e3b341&logo=github" alt="Total stars" />
-  <img src="https://img.shields.io/github/followers/TusharKumar-786?style=for-the-badge&label=Followers&color=2ea44f&logo=github" alt="Followers" />
-  <img src="https://komarev.com/ghpvc/?username=tusharkumar-786&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <img src="./assets/stats.svg" width="49%" alt="GitHub stats" />
+  <img src="./assets/languages.svg" width="49%" alt="Languages by repository" />
 </p>
 
-<p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=TusharKumar-786&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TusharKumar-786&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
+## 📈 Commit Activity
 
-## 🔥 Contribution Streak
-
-<p align="center"><img src="https://streak-stats.demolab.com/?user=TusharKumar-786&theme=tokyonight&hide_border=true&v=3" alt="Contribution streak" /></p>
-
-## 📈 Commit Activity Graph
-
-<p align="center"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=TusharKumar-786&bg_color=1a1b27&color=58a6ff&line=8b5cf6&point=ffffff&area=true&area_color=6a11cb&hide_border=true&radius=10&custom_title=Tushar%27s%20Contribution%20Journey&v=2" width="100%" alt="Contribution activity graph" /></p>
+<p align="center"><a href="https://tusharkumar-786.github.io/TusharKumar-786/"><img src="./assets/activity.svg" width="100%" alt="Contributions in the last 60 days. Click for daily detail." /></a></p>
 
 ## 🤝 Let's Connect
 
-<p align="center">I'm open to internships, collaborations and tech conversations. Reach me on <a href="https://linkedin.com/in/tushar-kumar-78534a408">LinkedIn</a> or <a href="mailto:tusharsingla3690@gmail.com">email</a>.</p>
+If you're hiring interns, building something with React or Node.js, or just want to talk about Gen AI, I'd like to hear from you.
+
+**[Message me on LinkedIn](https://linkedin.com/in/tushar-kumar-78534a408)** · **[Send an email](mailto:tusharsingla3690@gmail.com)** · **[See what I'm building](https://github.com/TusharKumar-786?tab=repositories)**
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6a11cb,100:2575fc&height=100&section=footer" width="100%" alt="" /></p>
