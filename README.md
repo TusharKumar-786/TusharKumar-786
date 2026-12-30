@@ -62,6 +62,10 @@ const tushar = {
 
 If you're hiring interns, building something with React or Node.js, or just want to talk about Gen AI, I'd like to hear from you.
 
-**[Message me on LinkedIn](https://linkedin.com/in/tushar-kumar-78534a408)** · **[Send an email](mailto:tusharsingla3690@gmail.com)** · **[See what I'm building](https://github.com/TusharKumar-786?tab=repositories)**
+<p align="center">
+  <a href="https://linkedin.com/in/tushar-kumar-78534a408"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-0A66C2?logoColor=white&style=for-the-badge" alt="Message me on LinkedIn" /></a>
+  <a href="mailto:tusharsingla3690@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="Send an email" /></a>
+  <a href="https://github.com/TusharKumar-786?tab=repositories"><img src="https://img.shields.io/badge/See_what_I'm_building-6a11cb?logo=github&logoColor=white&style=for-the-badge" alt="See what I'm building" /></a>
+</p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6a11cb,100:2575fc&height=100&section=footer" width="100%" alt="" /></p>
