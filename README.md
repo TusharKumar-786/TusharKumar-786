@@ -56,7 +56,7 @@ const tushar = {
 
 ## 📈 Commit Activity
 
-<p align="center"><a href="https://tusharkumar-786.github.io/TusharKumar-786/"><img src="./assets/activity.svg" width="100%" alt="Contributions in the last 60 days. Click for daily detail." /></a></p>
+<p align="center"><a href="https://github.com/TusharKumar-786"><img src="./assets/activity.svg" width="100%" alt="Contributions in the last 60 days. Click to view profile." /></a></p>
 
 ## 🤝 Let's Connect
 
